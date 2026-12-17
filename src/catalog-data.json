@@ -4,6 +4,7 @@
     "name": "Onion Powder",
     "groupId": "powders",
     "description": "Selected onions are processed through controlled dehydration and fine milling to create a uniform, easy-to-dose ingredient. Suitable for gravies, soups, sauces and seasoning blends, with emphasis on hygienic handling and batch-to-batch consistency.",
+    "detailImage": "/product-images/powders-onion-powder.jpg",
     "image": "/product-images/powders-onion-client.jpg"
   },
   {
@@ -11,6 +12,7 @@
     "name": "Tomato Powder",
     "groupId": "powders",
     "description": "Quality tomatoes are transformed into a concentrated dry ingredient through controlled moisture reduction and milling. Ideal for instant soups, sauces, spice blends and food manufacturing applications requiring convenient tomato flavour.",
+    "detailImage": "/product-images/powders-tomato-powder.jpg",
     "image": "/product-images/powders-tomato-client.jpg"
   },
   {
@@ -18,6 +20,7 @@
     "name": "Green Chilli Powder",
     "groupId": "powders",
     "description": "Carefully selected green chillies are dried and milled into a convenient seasoning ingredient. Designed for consistent dosing in chutneys, marinades, spice formulations and savoury foods.",
+    "detailImage": "/product-images/powders-green-chilli-powder.jpg",
     "image": "/product-images/powders-green-chilli-client.jpg"
   },
   {
@@ -25,6 +28,7 @@
     "name": "Methi Powder",
     "groupId": "powders",
     "description": "Fenugreek leaves are carefully dried and milled to produce a practical ingredient with a distinctive herbal aroma. Suitable for Indian gravies, parathas, instant mixes and commercial food preparations.",
+    "detailImage": "/product-images/powders-methi-powder.jpg",
     "image": "/product-images/powders-methi-client.jpg"
   },
   {
@@ -32,6 +36,7 @@
     "name": "Moringa Powder",
     "groupId": "powders",
     "description": "Selected moringa leaves are processed using controlled drying and fine milling to deliver a convenient botanical food ingredient. Batch-wise checks for identity, moisture and relevant contaminants support product consistency.",
+    "detailImage": "/product-images/powders-moringa-powder.jpg",
     "image": "/product-images/powders-moringa-client.jpg"
   },
   {
@@ -39,6 +44,7 @@
     "name": "Amla Powder",
     "groupId": "powders",
     "description": "Carefully sourced Indian gooseberries are processed into a fine powder with attention to raw-material quality and moisture control. Suitable for permitted food formulations and other approved applications, subject to product specifications.",
+    "detailImage": "/product-images/powders-amla-powder.jpg",
     "image": "/product-images/powders-amla-client.jpg"
   },
   {
@@ -46,6 +52,7 @@
     "name": "Neem Powder",
     "groupId": "powders",
     "description": "Authenticated neem leaves are processed with attention to raw-material identity, cleanliness and batch consistency. Intended only for applications permitted under the relevant product regulations; edible use must be verified before sale.",
+    "detailImage": "/product-images/powders-neem-powder.jpg",
     "image": "/product-images/powders-neem-client.jpg"
   },
   {
@@ -53,6 +60,7 @@
     "name": "Beetroot Powder",
     "groupId": "powders",
     "description": "Selected beetroot is dried and milled into a fine ingredient with a distinctive colour and earthy flavour. Designed for bakery mixes, beverage formulations, soups, pasta and other suitable food applications.",
+    "detailImage": "/product-images/powders-beetroot-powder.jpg",
     "image": "/product-images/powders-beetroot-client.jpg"
   },
   {
@@ -60,6 +68,7 @@
     "name": "Curry Leaf Powder",
     "groupId": "powders",
     "description": "Freshly sourced curry leaves are carefully dried and milled into a convenient culinary ingredient. Suitable for podi, rice seasonings, chutney blends and food-service formulations that require consistent flavour delivery.",
+    "detailImage": "/product-images/powders-curry-leaf-powder.jpg",
     "image": "/product-images/powders-curry-leaf-client.jpg"
   },
   {
@@ -67,6 +76,7 @@
     "name": "Carrot Powder",
     "groupId": "powders",
     "description": "Quality carrots undergo controlled drying and milling to create a versatile, shelf-stable ingredient when correctly packed. Suitable for soups, sauces, bakery products and vegetable-based food formulations.",
+    "detailImage": "/product-images/powders-carrot-powder.jpg",
     "image": "/product-images/powders-carrot-client.jpg"
   },
   {

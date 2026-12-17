@@ -24,7 +24,7 @@ const go = (path) => {
 };
 
 function Logo({ light = false }) {
-  return <a className="r-logo" href="/" aria-label="Rumira Foods home" onClick={(event) => { event.preventDefault(); go('/'); }}><img src={light ? '/rumira-logo-light.svg' : '/rumira-logo.svg'} alt="" width="52" height="52" /><span className="rumira-wordmark"><strong>RUMIRA</strong><span>FOODS</span></span></a>;
+  return <a className="r-logo" href="/" aria-label="Rumira Foods home" onClick={(event) => { event.preventDefault(); go('/'); }}><img src={light ? '/rumira-logo-light.svg' : '/rumira-logo.svg'} alt="" width="160" height="42" /></a>;
 }
 
 function Btn({ href, children, green = false }) {

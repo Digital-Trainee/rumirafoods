@@ -10,17 +10,12 @@ const wa = (message) => `https://wa.me/${phone}?text=${encodeURIComponent(messag
 const url = (product) => `/products/${product.id}`;
 
 function Brand({ navigate, light = false }) {
-  return <a className="px-brand" href="/" aria-label="Rumira Foods home" onClick={(event) => { event.preventDefault(); navigate('/'); }}><img src={light ? '/rumira-logo-light.svg' : '/rumira-logo.svg'} alt="" width="52" height="52" /><span className="rumira-wordmark"><strong>RUMIRA</strong><span>FOODS</span></span></a>;
+  return <a className="px-brand" href="/" aria-label="Rumira Foods home" onClick={(event) => { event.preventDefault(); navigate('/'); }}><img src={light ? '/rumira-logo-light.svg' : '/rumira-logo.svg'} alt="" width="160" height="42" /></a>;
 }
 
 function Photo({ product, large }) {
-  const isDipProduct = ['coffee-dips', 'flavoured-coffee', 'herbal-teas'].includes(product.groupId);
-  const isClientPhoto = product.image.includes('-client.') || ['snacks-chips-combo', 'botanicals-black-haldi'].includes(product.id);
-  const isPortraitCoffee = ['coffee-dips-focus', 'coffee-dips-saffron-royal'].includes(product.id);
-  const isWidePowder = product.groupId === 'powders' && isClientPhoto;
-  const shape = isWidePowder ? 'wide' : isPortraitCoffee ? 'portrait' : product.groupId === 'coffee-dips' ? 'square' : isClientPhoto || ['herbal-teas', 'flavoured-coffee'].includes(product.groupId) ? 'landscape' : '';
-  return <div className={`px-photo${large ? ' px-photo-large' : ''}${isDipProduct ? ' px-photo-dip' : ''}${isClientPhoto ? ' px-photo-client' : ''}${shape ? ` px-photo-${shape}` : ''}`}>
-    <img src={product.image} alt={product.imageAlt || product.name} loading={large ? 'eager' : 'lazy'} />
+  return <div className={large ? 'px-photo px-photo-large' : 'px-photo'}>
+    <img src={large && product.detailImage ? product.detailImage : product.image} alt={product.imageAlt || product.name} loading={large ? 'eager' : 'lazy'} />
   </div>;
 }
 
